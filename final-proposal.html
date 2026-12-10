@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    
+  <title>Final website proposal</title>
+
+    <style>
+        body {
+            background-color: #024747;
+            font-family: 'Courier New', Courier, monospace;
+            color: #faf3dd;
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            color: #d8b56d;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        button {
+            background-color: #d8b56d;
+            color: #1d263b;
+            font-family: unset;
+            font-weight: bolder;
+            border: solid;
+            padding: 15px 20px;
+            margin: 10px;
+            border-radius: 50px;
+        }
+
+        .info {
+            background-color: #432e2e;
+            padding: 20px;
+            margin: 20px auto;
+            max-width: 600px;
+            border-radius: 10px;
+        }
+
+        .details {
+            display: none;
+        }
+    </style>
+
+</head>
+
+     <body>
+
+    <h1>CRYPTIDS</h1>
+    <p>Final Website Project Proposal</p>
+
+    <div id="home"></div>
+
+    <div class="info">
+
+        <button id="themeBtn">Theme</button>
+        <button id="descBtn">Website Description</button>
+        <button id="desiBtn">Fonts & Colors</button>
+        <button id="javaBtn">JavaScript & p5.js</button>
+        <button id="jqueBtn">jQuery Ideas</button>
+
+        <div id="themeInfo" class="details">
+            <h2>Theme</h2>
+            <p>
+                My website will explore the world of cryptids and provide information on things like their description, where each creature originates, background information and any recent sightings by linking external articles or sources. 
+            </p>
+        </div>
+
+        <div id="descriptionInfo" class="details">
+            <h2>Website Description</h2>
+            <p>
+                The website will feature information about famous cryptids and separate them by category: Terrestrial, Aquatic, and Flying cryptids. The first page will be the home page which will just consist of a brief description and a visual.  There will be a page dedicated to each category and will provide links to external websites for the viewer to explore. I would also like to add an interactive element to the website that the user can interact with.    
+            </p>
+        </div>
+
+        <div id="designInfo" class="details">
+            <h2>Fonts & Colors</h2>
+            <p>
+                I want to use more detailed and expressive fonts for headings
+                and simpler fonts for paragraphs to make the content legible for the user. My color palette
+                will include dark green, black, lighter browns and some gold accents for details I want emphasized. The goal is to create a sort of mysterious and slightly eerie aesthetic to match the topic and the content. 
+            </p>
+        </div>
+
+        <div id="javascriptInfo" class="details">
+            <h2>JavaScript & p5.js</h2>
+            <p>
+                My JavaScript element could be an interactive map that users can click around different states or areas that indicate a different creature and reveal information on that specific creature. For p5.js, I want to create an animated background that shows a sky with stars or misty clouds that fall toward the bottom of the screen which would add to that mysterious tone and aesthetic. 
+            </p>
+        </div>
+
+        <div id="jqueryInfo" class="details">
+            <h2>jQuery Ideas</h2>
+            <p>
+                I plan to use jQuery to create interactive buttons, that would 
+                reveal and hide additional cryptid information underneath every image for every category of cryptid.  
+            </p>
+        </div>
+
+    </div>
+    
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script>
+
+        // append()
+   $(document).ready(function() {
+          //$ >> this accesses jquery 
+          //.ready() >> tells the browser to wait until the html doc is ready before executing any code
+          //function() >> function that holds the instrucutions you want to execute >> { this bracket is like saying once the page is ready do this 
+
+     $("#home").append( "<p>I will explore the world of cryptids and provide explanations for how they came to be.</p>"
+            );
+
+
+        $("#themeBtn").click(function() {
+   $(".details").hide();
+    $("#themeInfo").slideDown();
+});
+
+$("#descBtn").click(function() {
+//$(".details").hide();
+//$("#descriptionInfo").slideDown();
+$("#descriptionInfo").slideToggle("normal");
+});
+
+$("#desiBtn").click(function() {
+$(".details").hide();
+ $("#designInfo").fadeIn("slow");
+});
+
+$("#javaBtn").click(function() {
+$(".details").hide();
+$("#javascriptInfo").slideDown();
+});
+
+$("#jqueBtn").click(function() {
+    $(".details").hide();
+    $("#jqueryInfo").slideDown();  
+});
+
+});
+
+
+
+    </script>
+
+   </body>
+
+</html>
